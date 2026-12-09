@@ -1,0 +1,285 @@
+.red-border {
+    border: 2px solid rgb(52, 48, 48);
+    /* margin:3px; */
+}
+
+.flex {
+    display: flex;
+
+}
+
+.justify-content {
+    justify-content: center;
+}
+
+.itme-align {
+    align-items: center;
+}
+
+.home ul li {
+    display: flex;
+    list-style: none;
+    width: 15px;
+    gap: 15px;
+    margin: 3px;
+    padding: 5px;
+    color: white;
+}
+/* 
+.liberary ul li {
+    display: flex;
+    list-style: none;
+    width: 255px;
+    gap: 15px;
+    margin: 3px;
+    padding: 5px;
+    color: white;
+    max-height: 400px;
+    overflow-y: auto;
+} */
+ .liberary{
+    
+    position: relative;
+    overflow: hidden;
+    
+ }
+ 
+
+.footer {
+    display: flex;
+    color: white;
+}
+
+.footer a {
+    color: rgb(75, 73, 73) !important;
+}
+
+.bottom-links-list {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.width {
+    width: 10px;
+}
+
+.bg-black {
+    background-color: black;
+    color: rgb(132, 122, 122);
+}
+
+.invert {
+    filter: invert(1);
+}
+
+.bg-grey {
+    background-color: #202020;
+}
+
+.m-5 {
+    margin: 5px;
+}
+
+.rounded {
+    border-radius: 7px;
+}
+
+.padding {
+    padding: 10px;
+}
+
+.color {
+    color: white;
+}
+
+.spacearound {
+    justify-content: space-between;
+}
+
+.card {
+    width: 195px;
+    padding: 10px;
+    margin: 5px;
+    position: relative;
+    transition: background-color 0.3s ease;
+}
+
+.card-bg{
+    background-color:rgb(53, 52, 52);
+
+      
+
+}
+.card:hover {
+    background-color: rgb(59, 59, 59);
+}
+
+.card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 6px;
+   
+   
+}
+
+.card h3 {
+    margin: 12px 0 6px;
+    font-size: 16px;
+}
+
+.card p {
+    margin: 0;
+    color: #b3b3b3;
+    font-size: 14px;
+}
+
+/* .play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: none;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    z-index: 10;
+} */
+
+/* .card  i {
+    font-size: 50px;
+    color: red;
+    padding: 10px;
+    width: 10px;
+    display: inline-flex;
+    height: 10px;
+    background-color: red;
+} */
+
+.image-wraper {
+    background-color: blue;
+    position: relative;
+    width: 180px;
+    height: 180px;
+}
+
+.play{
+    position:absolute;
+    right:20px;
+    top:213px;
+   
+}
+
+
+.play {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background: #1ed760;
+    cursor: pointer;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+
+    transition: 
+        opacity 0.3s ease,
+        visibility 0.3s ease,
+        transform 0.3s ease;
+}
+.card:hover .play {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+.playlis{
+    width:100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap:20px;
+    overflow-y: auto;
+    max-height: 75vh;
+    
+}
+.playnow{
+    display: flex;
+    justify-content: center;
+}
+.songlist .info{
+    width: 400px;
+    font-size: 13px;
+}
+.songlist{
+    height: 344px;
+    overflow: auto;
+}
+.seekbar{
+    height: 0px;
+    width: 90%;
+    
+    border: 1px solid green;
+    bottom: 2px;
+    position: absolute;
+    border-radius: 10px;
+    margin: 3px;
+    cursor: pointer;
+
+    
+}
+.circle{
+    width: 15px;
+    height: 12px;
+    background-color: green;
+    border-radius: 50%;
+    position: absolute;
+    top:-6px;
+    left: 0%;
+    transition: left 0.5s;
+
+}
+.songbutton{
+    cursor: pointer;
+    ;
+}
+.songinfo,.songtime{
+    color: black;
+    padding:0 2px;
+}
+.abovebar{
+    display: flex;
+    justify-content: space-between;
+    position:static;
+    top: -1px;
+    
+}
+.liberary{
+    border-radius: 5px;
+    margin: 0 0 10px 0;
+    height: 76vh;
+    max-width: 340vw;
+}
+
+.volume{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.range input{
+    width: 180px;
+    cursor: pointer;
+}
+.volumesetup{
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}

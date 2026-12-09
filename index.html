@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="icon" href="favicon.ico">
+    <link rel="icon" type="image/png" href="img/spotify.png">
+     <title>Spotify</title>
+
+</head>
+
+
+<body>
+    <div class="container flex">
+        <div class="left red-border bg-black">
+            <div class="closebtn">
+                <img src="img/close.svg" class="invert" alt="">
+            </div>
+
+            <div class="home m-5 bg-grey  rounded padding">
+
+                <ul class="">
+                    <li><img src="img/logo.svg" alt="" class="invert "></li>
+                    <li><img src="img/home.svg" class="invert" alt="">home</li>
+                    <li><img src="img/search.svg" class="invert" alt="">search</li>
+                </ul>
+            </div>
+            <div class="liberary bg-grey padding m-5 color ">
+                <p class="padding">your liberary</p>
+
+                <div class="songlist">
+                    <ul>
+
+                    </ul>
+                </div>
+
+                <ul>
+
+                </ul>
+
+            </div>
+        </div>
+        <div class="right red-border bg-black  ">
+
+
+            <div class="nav bg-grey flex spacearound">
+                <div class="humburger">
+                    <img src="img/menu.svg" class="menu" alt="menu">
+
+
+                    <!-- Left Arrow -->
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    <!-- Right Arrow -->
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </div>
+
+                <div class="button bg-grey ">
+                    <button class="padding rounded signbtn bg-grey">signup</button>
+                    <button class="padding rounded loginbtn bg-grey">login</button>
+                </div>
+            </div>
+            <h1>spotify playlist</h1>
+            <div class="playlis flex spacaround ">
+            </div>
+            <div class="playbar">
+                <div class="seekbar">
+                    <div class="circle">
+
+                    </div>
+                </div>
+                <div class="abovebar">
+
+
+                    <div class="songinfo">
+
+
+                    </div>
+                    <div class="songbutton">
+                        <img src="img/previous.svg" alt="previousbtn" id="previous">
+                        <img src="img/play.svg" alt="previousbtn" id="play">
+                        <img src="img/nextsong.svg" alt="nextbtn" id="next">
+                    </div>
+                    <div class="volumesetup">
+                        <div class="songtime">
+
+                        </div>
+                        <div class="volume">
+
+                            <img src="img/volume.svg" width="" alt="">
+
+
+
+                            <div class="range">
+                                <input type="range" name="volume" id="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

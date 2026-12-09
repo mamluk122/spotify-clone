@@ -1,0 +1,181 @@
+/* body{
+    background-color: black;
+    color:white;
+} */
+*{
+    margin:0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-color: black;
+}
+
+
+.left{
+    width:25vw;
+    padding: 10px;
+    box-sizing: border-box;
+    
+}
+.right{
+   width: 75vw;
+    height: 100vh;
+    box-sizing: border-box;
+    background-color: black;
+
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+.signbtn{
+    background-color: black;
+    color: grey;
+    font-weight: bold;
+    border:none;
+    outline: none;
+    cursor: pointer;
+}
+.signbtn:hover{
+    font-size: 1rem;
+    color: white;
+}
+.loginbtn{
+    border:none;
+    outline:none;
+    color:grey;
+    cursor: pointer;;
+
+}
+.loginbtn:hover{
+    font-weight: bold;
+    font-size: 1.1rem;
+    color:white;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+.main-content {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #000 #222;
+}
+
+/* Dark scrollbar */
+.main-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.main-content::-webkit-scrollbar-track {
+    background: #222;
+}
+
+.main-content::-webkit-scrollbar-thumb {
+    background: #000;
+    border-radius: 10px;
+}
+
+/* Playbar */
+.playbar {
+    height: 50px;
+    
+    width: 72vw;
+    background-color: rgb(50, 51, 50);
+    color: white;
+    width: 75%;
+    display: flex;
+    
+    justify-content: center;
+    flex-direction: column;
+    bottom: 30px;
+    position: fixed;
+    border-radius: 15px;
+    margin: 3px;
+}
+
+.songlist ul li{
+    list-style-type: decimal;
+    display: flex;
+    padding: 10px 0;
+    gap:34px;
+    cursor: pointer;
+    font-size: 12px;
+    border:1px solid white;
+    margin: 10px 0;
+    justify-content: space-between;
+    max-width: 340vw;
+
+}
+.songlist ul {
+   
+    padding: 12px 0;
+    
+}
+.menu{
+    display: none;
+}
+.humburger{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.closebtn{
+    display: none;
+}
+.volumesetup{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 0px;
+}
+
+@media(max-width:1400px){
+    .left{
+        background-color: red;
+        position: absolute;
+        left:-120%;
+        transition: .2s;
+        z-index: 1;
+        width:385px;
+
+    }
+    .right{
+        width: 100vw;
+
+    }
+    .playbar{
+        width: 98vw;
+        height: 155px;
+    }
+    .menu{
+        display: block;
+        cursor: pointer;
+    }
+    .closebtn{
+        position: absolute;
+        right: 20px;
+        display: block;
+        cursor: pointer;
+    }
+    .card{
+       min-width: 90vw;
+    }
+    .right{
+        margin: 0;
+    }
+    .abovebar{
+        flex-direction: column;
+        gap: 5px;
+        align-items: center;
+    }
+
+}
